@@ -15,10 +15,10 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 | Date | Problem | Level | Category | Difficulty | Language | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-17 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) |
 | 2026-12-17 | [Q0.14 - ASCII Code to Character](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.14-ascii-code-to-character) |
 | 2026-12-17 | [Q0.9 - Print Integer with Explicit Sign](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.9-print-integer-with-explicit-sign) |
 | 2026-12-17 | [Q0.23 - Size of Integer in Bytes](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.23-size-of-integer-in-bytes) |
-| 2026-12-17 | [Q0.15 - Float to Integer Truncation](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.15-float-to-integer-truncation) |
 | 2026-12-17 | [Q0.12 - Product of Two Integers](./Problems/Level-1/Math/Q0.12-product-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.12-product-of-two-integers) |
 | 2026-12-17 | [Q0.11 - Sum of Two Integers](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) | Level 1 | Math | `Beginner` | code | [View](./Problems/Level-1/Math/Q0.11-sum-of-two-integers) |
 | 2026-12-17 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | python | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
