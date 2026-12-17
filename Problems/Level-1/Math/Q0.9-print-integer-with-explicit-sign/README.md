@@ -8,4 +8,4 @@
 
 ## Problem
 
-Get an integer from the user and print the number along with its sign.
+Solved on SEED-IT Platform.
