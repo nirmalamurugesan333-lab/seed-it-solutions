@@ -12,7 +12,7 @@ Test Cases: 30 / 30 Passed (100%)
 """
 
 s=input()
-for i in s:
-    if i.islower():
+for ch in s:
+    if ch.islower():
         break
-    print(i,end="")
+    print(ch,end="")
