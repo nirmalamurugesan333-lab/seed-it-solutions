@@ -1,6 +1,6 @@
 {
   "version": "2.0.0",
-  "lastSynced": "2026-12-18T04:03:16.261Z",
+  "lastSynced": "2026-12-18T08:24:52.893Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -223,15 +223,22 @@
     "Q0.22": {
       "questionId": "Q0.22",
       "title": "Print Float in Scientific Notation",
-      "level": 1,
+      "slug": "basic-level-1-datatypes-2",
       "category": "Math",
       "difficulty": "Beginner",
-      "language": "python",
-      "languages": [
-        "python"
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
       ],
+      "isCourseProblem": false,
       "folderPath": "Problems/Level-1/Math/Q0.22-print-float-in-scientific-notation",
-      "lastSolvedAt": "2026-12-17T14:56:07.262Z"
+      "languages": [
+        "python",
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:24:52.893Z"
     },
     "Q0.20": {
       "questionId": "Q0.20",
