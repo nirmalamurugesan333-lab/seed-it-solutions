@@ -400,8 +400,21 @@
         "python3"
       ],
       "lastSolvedAt": "2026-12-18T10:01:19.815Z"
+    },
+    "Q0.32": {
+      "questionId": "Q0.32",
+      "title": "Odd or Even Parity Check",
+      "level": 1,
+      "category": "General",
+      "difficulty": "Easy",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/General/Q0.32-odd-or-even-parity-check",
+      "lastSolvedAt": "2026-12-18T12:13:04.859Z"
     }
   },
   "projects": {},
-  "lastSynced": "2026-12-18T12:12:56.191Z"
+  "lastSynced": "2026-12-18T12:13:04.860Z"
 }
