@@ -4,23 +4,24 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-22%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-22-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-23%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-23-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-0-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 22 | Math |
+| **Level 1** | 23 | Math |
 
 ### Languages Breakdown
 
-- **PYTHON3**: 14 solutions
+- **PYTHON3**: 15 solutions
 - **PYTHON**: 10 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.29-sort-three-integers) |
 | 2026-12-18 | [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary) |
 | 2026-12-18 | [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.27-scan-letters-only) |
 | 2026-12-18 | [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) |
@@ -47,9 +48,9 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (22 Problems)</b></summary>
+<summary><b>Level 1 (23 Problems)</b></summary>
 
-#### Math (22)
+#### Math (23)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python3)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python3)
@@ -73,6 +74,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.26 - Scan String Until Lowercase Letter](./Problems/Level-1/Math/Q0.26-scan-string-until-lowercase-letter) — `Beginner` (python3)
 - [Q0.27 - Scan Letters Only](./Problems/Level-1/Math/Q0.27-scan-letters-only) — `Beginner` (python3)
 - [Q0.28 - Maximum of Three Numbers using Ternary](./Problems/Level-1/Math/Q0.28-maximum-of-three-numbers-using-ternary) — `Beginner` (python3)
+- [Q0.29 - Sort Three Integers](./Problems/Level-1/Math/Q0.29-sort-three-integers) — `Beginner` (python3)
 
 </details>
 
