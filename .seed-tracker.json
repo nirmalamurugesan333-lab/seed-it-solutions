@@ -1,5 +1,6 @@
 {
   "version": "2.0.0",
+  "lastSynced": "2026-12-18T03:53:14.611Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -235,17 +236,23 @@
     "Q0.20": {
       "questionId": "Q0.20",
       "title": "Print Newline Escape Literal",
-      "level": 1,
+      "slug": "basic-level-0-datatypes-19-1",
       "category": "Math",
       "difficulty": "Beginner",
-      "language": "python",
-      "languages": [
-        "python"
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
       ],
+      "isCourseProblem": false,
       "folderPath": "Problems/Level-1/Math/Q0.20-print-newline-escape-literal",
-      "lastSolvedAt": "2026-12-17T14:56:13.692Z"
+      "languages": [
+        "python",
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T03:53:14.611Z"
     }
   },
-  "projects": {},
-  "lastSynced": "2026-12-17T14:56:13.692Z"
+  "projects": {}
 }
